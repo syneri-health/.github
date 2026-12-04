@@ -1,0 +1,42 @@
+name: "Divergência / Discrepancy"
+description: "Um resultado não bate com o publicado. / A result does not match the published one."
+title: "[Divergência] "
+body:
+  - type: textarea
+    id: o_que
+    attributes:
+      label: "O que não bate / What does not match"
+      description: "Número ou resultado, e onde aparece. / Number or result, and where it appears."
+    validations:
+      required: true
+  - type: input
+    id: arquivo
+    attributes:
+      label: "Arquivo, tabela ou script / File, table or script"
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: "Versão dos dados ou do Release / Data or Release version"
+    validations:
+      required: true
+  - type: textarea
+    id: comando
+    attributes:
+      label: "Comando rodado / Command run"
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: esperado
+    attributes:
+      label: "Valor esperado / Expected value"
+    validations:
+      required: true
+  - type: input
+    id: obtido
+    attributes:
+      label: "Valor obtido / Obtained value"
+    validations:
+      required: true

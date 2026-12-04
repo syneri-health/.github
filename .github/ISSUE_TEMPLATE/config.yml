@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Segurança ou dado sensível / Security or sensitive data"
+    url: https://github.com/syneri-health/.github/blob/main/SECURITY.md
+    about: "Reporte privado, não use issue pública. / Private report, do not use a public issue."

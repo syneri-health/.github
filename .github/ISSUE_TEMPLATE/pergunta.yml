@@ -1,0 +1,14 @@
+name: "Pergunta / Question"
+description: "Dúvida sobre método, definição ou limite. / Question about methods, definitions or limitations."
+title: "[Pergunta] "
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: "Pergunta / Question"
+    validations:
+      required: true
+  - type: input
+    id: referencia
+    attributes:
+      label: "Trecho, arquivo ou link relacionado / Related section, file or link"
