@@ -8,6 +8,8 @@ A Syneri constrói infraestrutura auditável para o ciclo de receita da saúde s
 
 ### [glosa-aberta](https://github.com/syneri-health/glosa-aberta)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
+
 Estudo aberto e reprodutível sobre glosa em 8 milhões de internações do TISS aberto da ANS, eventos de 2025.
 
 | Tratamento do dado | Taxa de glosa em valor |
@@ -45,6 +47,8 @@ Syneri builds auditable infrastructure for the revenue cycle of Brazil's private
 ## Open research
 
 ### [glosa-aberta](https://github.com/syneri-health/glosa-aberta)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
 
 An open, reproducible study of claim denials in 8 million hospital stays from the public TISS data of ANS, 2025 events.
 
